@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.envrc
+
+# VS Code settings
+.vscode/
+
+# Test and coverage reports
+*.cover
+*.coverage
+coverage.xml
+htmlcov/
+.cache/
+.pytest_cache/
+
+# MacOS system files
+.DS_Store
+
+# PDF statements (if you want to ignore them)
+statement/*.pdf
+!statement/empty.pdf
+
+# Logs
+*.log
+
+# Build artifacts
+build/
+.venv/
+dependency_links.txt
+PKG-INFO
+SOURCES.txt
+top_level.txt
