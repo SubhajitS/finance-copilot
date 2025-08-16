@@ -36,3 +36,4 @@ dependency_links.txt
 PKG-INFO
 SOURCES.txt
 top_level.txt
+.env
