@@ -2,3 +2,6 @@ pdfplumber
 pytest
 psycopg2
 dotenv
+pandas
+openpyxl
+xlrd

@@ -24,6 +24,7 @@ htmlcov/
 
 # PDF statements (if you want to ignore them)
 statement/*.pdf
+statement/*.xls
 !statement/empty.pdf
 
 # Logs
